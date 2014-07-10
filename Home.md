@@ -69,7 +69,7 @@ usage: packager.py [-h] [--config CONFIG] [--version] [--build-id BUILD_ID]
                    [--make-targets-file MAKE_TARGETS_FILE]
 
 Description:
-Python Packager Script to Make Packages and Create an ISO
+Python Packager Script to Make Packages
 -------------------------------------------------------------------------------
 
 optional arguments:
