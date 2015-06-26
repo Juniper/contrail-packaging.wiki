@@ -27,4 +27,8 @@ Includes only Openstack packages, either downloaded from upstream or modified an
 contrail-installer-packages:
 Includes packages required to install contrail-fabric-utils package plus binutils packages and its dependencies 
 
-contrail-
+vrouter-openstack-extra: (TGZ)
+Includes only openstack packages required to install contrail vrouter
+
+cfgm-openstack-extra:
+Includes only openstack packages required to install contrail CFGM
