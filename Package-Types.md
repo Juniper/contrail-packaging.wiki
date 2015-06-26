@@ -1,0 +1,30 @@
+#Package Types
+Package type are tags defined in package config files to specify in which wrapper package the tagged package has to be packed. There are a list of packages defined in the package config files and they're usually grouped as
+
+#####Package Groups:
+1. Dependent packages, downloaded from Internet to resolve dependencies (contrail-dependent-packages)
+2. Third party packages, repackaged by contrail built from just sources or with additional bug fixes (contrail-thirdparty-packages)
+3. Openstack packages, either downloaded from upstream or modified and repackaged
+4. Contrail packages, Rest of contrail built packages
+
+There are multiple package types defined in package config files and they're explained below.
+
+contrail-install-packages:
+Includes all packages required for contrail installation (Dependent Packages + Thirdparty Packages + Openstack Packages + Contrail Packages)
+
+contrail-packages:
+Includes only contrail built core packages
+
+contrail-dependent-packages:
+Includes only Dependent packages downloaded from Internet to resolve package dependencies
+
+contrail-thirdparty-packages:
+Includes only third party packages packaged by contrail
+
+contrail-openstack-packages:
+Includes only Openstack packages, either downloaded from upstream or modified and repackaged
+
+contrail-installer-packages:
+Includes packages required to install contrail-fabric-utils package plus binutils packages and its dependencies 
+
+contrail-
