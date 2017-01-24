@@ -46,8 +46,11 @@ If there is a change in files to be installed/packaged  for the new SKU/SERIES
     Copy existing rules.in to rules.<PREVIOUS_SERIES>.<PREVIOUS_SKU>.in and add install files specific to that SKU   (Only  if a particular SKU  has  different  set of files to be installed/packaged other than  rules.<PREVIOUS_SERIES>.in created in previous step)
     Modify the existing rules to work for the new SKU/SERIES
 
-If there is no change in dependencies and files to be installed/packaged  for the new SKU/SERIES, Existing rules/control will work for the new SKU/SERIES
+If there is no change in dependencies and files to be installed/packaged  for the new SKU/SERIES
 
-This way 
-we can avoid code duplication in Makefile for every SKU with just the target name suffix change
-No need to worry about control.in/rules change if there is no difference between previous and new SKU/SERIES
+    Existing rules/control will work for the new SKU/SERIES
+
+Advantages of this design
+
+    we can avoid code duplication in Makefile for every SKU with just the target name suffix change
+    No need to worry about control.in/rules change if there is no difference between previous and new SKU/SERIES
