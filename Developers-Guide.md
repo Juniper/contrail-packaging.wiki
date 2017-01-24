@@ -34,13 +34,13 @@ Similarly rule file precedent order follows,
 
 When introducing  new SKU/SERIES, 
 
-If there is a change in dependency for the new SKU/SERIES
+If there is a change in dependency for the new SKU/SERIES, Rollback the control.in as below
 
     Copy existing  control.in to control.<PREVIOUS_SERIES>.in
     Copy existing control.in to control.<PREVIOUS_SERIES>.<PREVIOUS_SKU>.in and add dependency  specific to that SKU   (Only  if a particular SKU  has  different  set of dependencies other than  control.<PREVIOUS_SERIES>.in created in previous step)
     Modify  the existing control.in to work for the new SKU/SERIES
 
-If there is a change in files to be installed/packaged  for the new SKU/SERIES
+If there is a change in files to be installed/packaged  for the new SKU/SERIES, Rollback the rules as below
 
     Copy existing  rules to rules.<PREVIOUS_SERIES>.in
     Copy existing rules.in to rules.<PREVIOUS_SERIES>.<PREVIOUS_SKU>.in and add install files specific to that SKU   (Only  if a particular SKU  has  different  set of files to be installed/packaged other than  rules.<PREVIOUS_SERIES>.in created in previous step)
