@@ -1,3 +1,12 @@
+Introduction
+
+Developers guide to make changes in the packaging repo for debain/redhat contrail packages
+
+Keywords:
+
+    SKU  -- Openstack release name (mitaka, newton etc..)
+    SERIES -- OS release (trusty, xenial etc..)
+
 # DEBIAN: Make targets design
 
 Makefile has common target  %-deb , which can handle make of all the packages for all SKU’s/SERIES, This is achieved by 
@@ -54,3 +63,9 @@ Advantages of this design
 
     we can avoid code duplication in Makefile for every SKU with just the target name suffix change
     No need to worry about control.in/rules change if there is no difference between previous and new SKU/SERIES
+
+
+
+# REDHAT: Make targets design
+
+## ***TODO***
