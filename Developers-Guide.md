@@ -4,7 +4,7 @@ Makefile has common target  %-deb , which can handle make of all the packages fo
 
 ## 1. control/control.in and rules are always for latest SKU/SERIES
 
-Making  rules and control or control.in  work for the Latest/greatest SKU/SERIES, With current change the it works for xenial /Newton
+Making  rules and control or control.in  work for the Latest/greatest SKU/SERIES
 
 ## 2. Creating SKU or SERIES.SKU specific control/rules file
 
